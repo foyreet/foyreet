@@ -21,9 +21,7 @@
 
 ## Article
 * [Active Inference: a research direction for safer AI agents](https://apartresearch.com/project/rl-vs-active-inference-with-respect-to-reward-hacking-8h3s) - Исследовал фундаментальные уязвимости Reinforcement Learning (в частности, reward hacking) и анализировал альтернативный подход на основе минимизации ожидаемой свободной энергии (EFE)
-## Agents
-* [Mail_sorting](https://github.com/foyreet/Mail_sorting) - Агент на базе LangGraph и локальной модели Qwen2.5-3B для автоматической фильтрации спама и обработки входящей почты
-* [Multimodal agent](https://github.com/foyreet/Multimodal_agent) - Мультимодальный ИИ-агент (LangGraph, BLIP-2) для автономного анализа документов и извлечения данных
+
 
 
   
